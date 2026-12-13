@@ -4,13 +4,24 @@ Aetheris pulled toward indigo for late nights and OLED screens.
 
 ## Install
 
-- Desktop (Vencord/Vesktop): [`Aetheris-Deep.theme.css`](https://github.com/GeeNuTz/discord-themes/releases/latest/download/Aetheris-Deep.theme.css)
-- Mobile (Revenge): [`Aetheris-Deep-Revenge.json`](https://github.com/GeeNuTz/discord-themes/releases/latest/download/Aetheris-Deep-Revenge.json)
+- **Desktop** (Vencord / Vesktop): [Aetheris-Deep.theme.css](https://raw.githubusercontent.com/GeeNuTz/aetheris-deep/main/Aetheris-Deep.theme.css)
+- **Mobile** (Revenge): [Aetheris-Deep-Revenge.json](https://raw.githubusercontent.com/GeeNuTz/aetheris-deep/main/Aetheris-Deep-Revenge.json)
 
-## Where this lives
+Paste the raw link into your client’s theme importer, or download the file and add it locally.
 
-The build is produced and released from the [`GeeNuTz/discord-themes`](https://github.com/GeeNuTz/discord-themes) monorepo; this repository is the per-theme home so the theme has its own description, README and issue tracker.
+## Palette
 
-## Credits
+| role | colour |
+|---|---|
+| accent | `#7636d8` |
+| background | `#0b0424` |
 
-Palette and structure belong to their original authors; see the monorepo README.
+**Variants:** desktop + Revenge
+
+## Source
+
+The CSS and the Revenge manifest in this repository are the published artefacts.
+
+## License
+
+See the licence of the original theme project; the built files are redistributed unchanged.
